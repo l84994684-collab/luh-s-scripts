@@ -1,0 +1,16 @@
+{
+  "code": "ko",
+  "label": "한국어",
+  "flag": "🇰🇷",
+  "select_placeholder": "언어를 선택하세요",
+  "default_title": "Keyward에 오신 것을 환영합니다",
+  "default_description": "위의 중요 안내를 확인하세요. 패널 버튼을 사용하여 키 등록, 스크립트 받기 또는 지원 티켓을 열 수 있습니다.",
+  "ephemeral_footer": "한국어로 번역됨 • 본인에게만 표시됩니다",
+  "welcome_title": "환영합니다, {user}님!",
+  "welcome_body": "**#{count}**번째 멤버입니다!\n{rules}을(를) 읽고 {verify}에서 인증을 완료하세요.",
+  "verify_title": "멤버 인증",
+  "verify_desc": "아래 버튼을 클릭하여 **멤버** 역할을 받고 서버를 이용하세요.",
+  "verify_btn": "인증하기",
+  "ticket_title": "고객 지원 센터",
+  "ticket_desc": "아래에서 카테고리를 선택하여 스태프와 비공개 티켓을 열어주세요."
+}

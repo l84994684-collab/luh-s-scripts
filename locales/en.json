@@ -1,0 +1,16 @@
+{
+  "code": "en",
+  "label": "English",
+  "flag": "🇺🇸",
+  "select_placeholder": "Select language",
+  "default_title": "Welcome to Keyward",
+  "default_description": "Check the important information above. Use the panel buttons to redeem your key, get your script, or open a support ticket.",
+  "ephemeral_footer": "Translated to English • Only visible to you",
+  "welcome_title": "Welcome, {user}!",
+  "welcome_body": "You are member **#{count}**!\nPlease read the {rules} and verify in {verify}.",
+  "verify_title": "Member Verification",
+  "verify_desc": "Click the button below to receive the **Member** role and unlock the server.",
+  "verify_btn": "Verify",
+  "ticket_title": "Support Center",
+  "ticket_desc": "Select a category below to open a private ticket with our staff team."
+}

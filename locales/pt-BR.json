@@ -1,0 +1,16 @@
+{
+  "code": "pt-BR",
+  "label": "Português (BR)",
+  "flag": "🇧🇷",
+  "select_placeholder": "Escolha um idioma / Select language",
+  "default_title": "Bem-vindo ao Keyward",
+  "default_description": "Confira as informações importantes acima. Use os botões do painel para resgatar sua chave, pegar seu script ou abrir um ticket de suporte.",
+  "ephemeral_footer": "Traduzido para Português (BR) • Visível apenas para você",
+  "welcome_title": "Bem-vindo(a), {user}!",
+  "welcome_body": "Você é o membro **#{count}** do servidor!\nLeia as {rules} e faça sua verificação em {verify}.",
+  "verify_title": "Verificação de Membro",
+  "verify_desc": "Clique no botão abaixo para receber o cargo **Membro** e liberar o acesso ao servidor.",
+  "verify_btn": "Verificar",
+  "ticket_title": "Central de Atendimento",
+  "ticket_desc": "Selecione uma categoria abaixo para abrir um ticket privado com a nossa equipe."
+}

@@ -1,0 +1,16 @@
+{
+  "code": "ja",
+  "label": "日本語",
+  "flag": "🇯🇵",
+  "select_placeholder": "言語を選択してください",
+  "default_title": "Keywardへようこそ",
+  "default_description": "上記の重要なお知らせをご確認ください。パネルボタンからキーの有効化、スクリプト取得、サポートチケット作成が可能です。",
+  "ephemeral_footer": "日本語に翻訳済み • あなたにのみ表示されます",
+  "welcome_title": "ようこそ、{user}さん！",
+  "welcome_body": "**#{count}**人目のメンバーです！\n{rules}を読んで、{verify}で認証を完了してください。",
+  "verify_title": "メンバー認証",
+  "verify_desc": "下のボタンをクリックして**メンバー**ロールを取得してください。",
+  "verify_btn": "認証する",
+  "ticket_title": "サポートセンター",
+  "ticket_desc": "下のカテゴリを選択してスタッフとプライベートチケットを開いてください。"
+}
