@@ -1,6 +1,7 @@
 FROM node:20-alpine
 WORKDIR /app
 COPY package*.json ./
-RUN npm install --omit=dev
+RUN npm install
 COPY . .
-CMD ["node", "dist-server/index.js"]
+RUN npm run build
+CMD ["node", "dist-server/bot.js"]
